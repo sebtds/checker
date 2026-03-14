@@ -1,0 +1,22 @@
+{
+  "username": "seb",
+  "operators": {
+    "Ash": {
+      "headgear": ["Sidewinder"],
+      "uniforms": ["Tomb Raider"],
+      "elite": true
+    },
+    "Jager": {
+      "headgear": ["Bundespolizei"],
+      "uniforms": [],
+      "elite": false
+    }
+  },
+  "weapons": {
+    "R4-C": ["Black Ice", "Plasma Pink"],
+    "416-C Carbine": ["Black Ice"],
+    "MP5": ["Omega"]
+  },
+  "charms": ["Gold Chibi", "Ranked Star"],
+  "attachment_skins": ["Velveteen", "Search and Rescue"]
+}
